@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1272636",
-  "normalizedTitle": "дтп на мкад chevrolet задел машину читательницы и скрылся читательница ищет очевидцев",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-10-29T15:47:52+03:00",
-  "addedAt": "2026-10-29T13:02:14.684882+00:00"
- },
- {
   "normalizedUrl": "https://people.onliner.by/go/1342223",
   "normalizedTitle": "это не отпугиватель а капкан в соцсетях возмущаются из за ловушек для птиц в тц минска",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:30155028",
   "publishedAt": "2026-11-28T07:00:57+03:00",
   "addedAt": "2026-11-28T13:01:38.021982+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1145271",
+  "normalizedTitle": "в метрополитене рассказали с каких станций начнут строительство кольцевой линии",
+  "source": "onliner.by",
+  "photoId": "ov:624b3eb8-32fb-44f0-833d-d546f02d1156",
+  "publishedAt": "2026-11-28T16:30:53+03:00",
+  "addedAt": "2026-11-28T18:01:33.782617+00:00"
  }
 ]
