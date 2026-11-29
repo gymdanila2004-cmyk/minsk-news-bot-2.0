@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://people.onliner.by/go/1342223",
-  "normalizedTitle": "это не отпугиватель а капкан в соцсетях возмущаются из за ловушек для птиц в тц минска",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-10-29T13:47:50+03:00",
-  "addedAt": "2026-10-29T18:02:16.391147+00:00"
- },
- {
-  "normalizedUrl": "https://realt.onliner.by/go/450644",
-  "normalizedTitle": "монстры или шедевры топ 10 лучших советских зданий минска эпохи модернизма",
-  "source": "onliner.by",
-  "photoId": "cm:35048409",
-  "publishedAt": "2026-10-30T07:00:27+03:00",
-  "addedAt": "2026-10-30T05:01:22.951497+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1272805",
   "normalizedTitle": "интересно кто был бы виноват водитель не ожидал подвоха а как бы действовали вы видео",
   "source": "onliner.by",
@@ -686,5 +670,13 @@
   "photoId": "ov:624b3eb8-32fb-44f0-833d-d546f02d1156",
   "publishedAt": "2026-11-28T16:30:53+03:00",
   "addedAt": "2026-11-28T18:01:33.782617+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1145255",
+  "normalizedTitle": "в парке горького завершают реконструкцию планетария что изменилось за это время",
+  "source": "onliner.by",
+  "photoId": "ov:4d118b1c-10f4-4cf1-8e3b-6cb22f04feaa",
+  "publishedAt": "2026-11-28T10:30:20+03:00",
+  "addedAt": "2026-11-29T05:01:32.808790+00:00"
  }
 ]
