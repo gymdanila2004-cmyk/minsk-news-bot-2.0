@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://realt.onliner.by/go/1140188",
-  "normalizedTitle": "очень компактные удобные в минске нашли участки для строительства 200 коттеджей",
-  "source": "onliner.by",
-  "photoId": "cm:141388209",
-  "publishedAt": "2026-10-31T09:47:32+03:00",
-  "addedAt": "2026-10-31T13:01:34.130753+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/pereodelis-v-novye-veshchi-v-primerochnoy-staruyu-odezhdu-ostavili-para-popytalas-obokrast",
   "normalizedTitle": "переоделись в новые вещи в примерочной а старую одежду оставили пара попыталась обокрасть магазин в минске",
   "source": "belnovosti.by",
@@ -678,5 +670,13 @@
   "photoId": "cm:80824051",
   "publishedAt": "2026-11-29T15:43:00+03:00",
   "addedAt": "2026-11-30T05:01:33.215295+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1145505",
+  "normalizedTitle": "уже забивают сваи и привозят панели что строится возле метро слуцкий гостинец",
+  "source": "onliner.by",
+  "photoId": "cm:149330448",
+  "publishedAt": "2026-11-30T15:21:08+03:00",
+  "addedAt": "2026-11-30T13:02:28.785431+00:00"
  }
 ]
