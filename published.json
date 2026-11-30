@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/pereodelis-v-novye-veshchi-v-primerochnoy-staruyu-odezhdu-ostavili-para-popytalas-obokrast",
-  "normalizedTitle": "переоделись в новые вещи в примерочной а старую одежду оставили пара попыталась обокрасть магазин в минске",
-  "source": "belnovosti.by",
-  "photoId": "cm:156466221",
-  "publishedAt": "2026-10-31T16:16:00+03:00",
-  "addedAt": "2026-10-31T18:01:19.739348+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/pyanyy-minchanin-ubil-gostyu-iz-za-divana-i-ostavil-telo-vozle-doma",
   "normalizedTitle": "пьяный минчанин убил гостью из за дивана и оставил тело возле дома",
   "source": "belnovosti.by",
@@ -678,5 +670,13 @@
   "photoId": "cm:149330448",
   "publishedAt": "2026-11-30T15:21:08+03:00",
   "addedAt": "2026-11-30T13:02:28.785431+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-pozhiloy-voditel-nissan-naehal-na-12-letnego-malchika",
+  "normalizedTitle": "в минске пожилой водитель nissan наехал на 12 летнего мальчика",
+  "source": "belnovosti.by",
+  "photoId": "cm:158484559",
+  "publishedAt": "2026-11-30T20:10:27+03:00",
+  "addedAt": "2026-11-30T18:01:45.389051+00:00"
  }
 ]
