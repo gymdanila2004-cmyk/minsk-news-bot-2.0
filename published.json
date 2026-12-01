@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1272954",
-  "normalizedTitle": "в минской области нетрезвого бесправника пришлось останавливать стрельбой по колесам авто видео",
-  "source": "onliner.by",
-  "photoId": "cm:143875268",
-  "publishedAt": "2026-11-01T14:36:17+03:00",
-  "addedAt": "2026-11-01T13:01:54.691306+00:00"
- },
- {
-  "normalizedUrl": "https://auto.onliner.by/go/1272993",
-  "normalizedTitle": "в минске скорая помощь столкнулась с трамваем пострадали три человека",
-  "source": "onliner.by",
-  "photoId": "cm:42099841",
-  "publishedAt": "2026-11-01T17:21:48+03:00",
-  "addedAt": "2026-11-01T18:01:48.143673+00:00"
- },
- {
   "normalizedUrl": "https://people.onliner.by/go/1342828",
   "normalizedTitle": "собрались 13 человек и два часа говорят о смерти что такое death café и зачем туда идти",
   "source": "onliner.by",
@@ -686,5 +670,13 @@
   "photoId": "cm:80400280",
   "publishedAt": "2026-12-01T11:52:38+03:00",
   "addedAt": "2026-12-01T13:01:36.515792+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/minchanka-otdala-kureru-u-nacbanka-sberezheniya-i-vzyatye-v-kredit-dengi-posle-zvonka",
+  "normalizedTitle": "минчанка отдала курьеру у нацбанка сбережения и взятые в кредит деньги после звонка начальника",
+  "source": "belnovosti.by",
+  "photoId": "ov:2f967c73-e256-4fb2-8248-32e1b801e82a",
+  "publishedAt": "2026-12-01T10:12:00+03:00",
+  "addedAt": "2026-12-01T18:01:51.512025+00:00"
  }
 ]
