@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273095",
-  "normalizedTitle": "выглядит пугающе живые трупы на дорогах минска обновлено",
-  "source": "onliner.by",
-  "photoId": "cm:2972458",
-  "publishedAt": "2026-11-02T15:19:04+03:00",
-  "addedAt": "2026-11-02T13:02:51.126277+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/razbity-4-avtomobilya-62-letnyaya-voditel-bmw-sprovocirovala-dtp-v-minske",
   "normalizedTitle": "разбиты 4 автомобиля 62 летняя водитель bmw спровоцировала дтп в минске",
   "source": "belnovosti.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:127131973",
   "publishedAt": "2026-12-02T14:44:34+03:00",
   "addedAt": "2026-12-02T13:01:44.843729+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-passazhirov-poezda-vysadili-na-stancii-metro-kupalovskaya-chto-proizoshlo",
+  "normalizedTitle": "в минске пассажиров поезда высадили на станции метро купаловская что произошло",
+  "source": "belnovosti.by",
+  "photoId": "ov:4e61ea11-79e2-4565-a644-1cad32f52b28",
+  "publishedAt": "2026-12-02T20:00:00+03:00",
+  "addedAt": "2026-12-02T18:01:39.960285+00:00"
  }
 ]
