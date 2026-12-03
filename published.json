@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/razbity-4-avtomobilya-62-letnyaya-voditel-bmw-sprovocirovala-dtp-v-minske",
-  "normalizedTitle": "разбиты 4 автомобиля 62 летняя водитель bmw спровоцировала дтп в минске",
-  "source": "belnovosti.by",
-  "photoId": "cm:128639471",
-  "publishedAt": "2026-11-02T19:10:00+03:00",
-  "addedAt": "2026-11-02T18:02:13.205954+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1273176",
   "normalizedTitle": "сильный хлопок и взрыв на трассе м6 загорелась фура",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:4e61ea11-79e2-4565-a644-1cad32f52b28",
   "publishedAt": "2026-12-02T20:00:00+03:00",
   "addedAt": "2026-12-02T18:01:39.960285+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1145805",
+  "normalizedTitle": "где в минске откроются катки и лыжные трассы начинаем собирать адреса",
+  "source": "onliner.by",
+  "photoId": "cm:141538475",
+  "publishedAt": "2026-12-02T16:28:02+03:00",
+  "addedAt": "2026-12-03T05:01:26.552370+00:00"
  }
 ]
