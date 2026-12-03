@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://realt.onliner.by/go/1140794",
-  "normalizedTitle": "стало известно когда в минск мире откроется новый храм",
-  "source": "onliner.by",
-  "photoId": "cm:14975131",
-  "publishedAt": "2026-11-03T15:37:28+03:00",
-  "addedAt": "2026-11-03T13:02:04.628285+00:00"
- },
- {
   "normalizedUrl": "https://people.onliner.by/go/1343240",
   "normalizedTitle": "пара из минска придумала tinder для собачников это как",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:71d01fe4-5290-4c03-ac46-8fdb333a15b2",
   "publishedAt": "2026-12-03T15:11:36+03:00",
   "addedAt": "2026-12-03T13:01:32.511367+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/bolee-170-minchan-postradali-ot-gololedicy-3-dekabrya-2026-goda",
+  "normalizedTitle": "более 170 минчан пострадали от гололедицы 3 декабря 2026 года",
+  "source": "belnovosti.by",
+  "photoId": "cm:60642289",
+  "publishedAt": "2026-12-03T18:41:05+03:00",
+  "addedAt": "2026-12-03T18:01:36.855920+00:00"
  }
 ]
