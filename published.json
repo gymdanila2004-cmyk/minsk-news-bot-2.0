@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://people.onliner.by/go/1343242",
-  "normalizedTitle": "увидел что она висит вниз головой кошка провела в венткамере больше недели но ее спасли",
-  "source": "onliner.by",
-  "photoId": "cm:140605629",
-  "publishedAt": "2026-11-03T17:06:05+03:00",
-  "addedAt": "2026-11-04T05:01:42.736046+00:00"
- },
- {
   "normalizedUrl": "https://sport.onliner.by/go/47424",
   "normalizedTitle": "мини футбольная столица узнала соперника по 1 8 финала лиги чемпионов",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:170295313",
   "publishedAt": "2026-12-04T08:00:37+03:00",
   "addedAt": "2026-12-04T05:01:24.166654+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/student-iz-minska-prodal-64-fanatam-dublikaty-biletov-na-koncert-mota-i-spustil-dengi-v",
+  "normalizedTitle": "студент из минска продал 64 фанатам дубликаты билетов на концерт мота и спустил деньги в казино",
+  "source": "belnovosti.by",
+  "photoId": "cm:743754",
+  "publishedAt": "2026-12-04T11:52:00+03:00",
+  "addedAt": "2026-12-04T13:01:38.091189+00:00"
  }
 ]
