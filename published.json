@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://sport.onliner.by/go/47424",
-  "normalizedTitle": "мини футбольная столица узнала соперника по 1 8 финала лиги чемпионов",
-  "source": "onliner.by",
-  "photoId": "cm:29765524",
-  "publishedAt": "2026-11-04T15:10:05+03:00",
-  "addedAt": "2026-11-04T13:02:31.288122+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1273418",
   "normalizedTitle": "водитель fiat двигался задним ходом по тротуару и наехал на пешехода видео",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:743754",
   "publishedAt": "2026-12-04T11:52:00+03:00",
   "addedAt": "2026-12-04T13:01:38.091189+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1278037",
+  "normalizedTitle": "водители в скорых в минске серьезное дтп бус отбросило аж за тротуар видео обновлено",
+  "source": "onliner.by",
+  "photoId": "ov:bba6ecc6-13e6-41c6-aae0-810264e2e9d6",
+  "publishedAt": "2026-12-04T19:43:17+03:00",
+  "addedAt": "2026-12-04T18:01:48.986218+00:00"
  }
 ]
