@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273418",
-  "normalizedTitle": "водитель fiat двигался задним ходом по тротуару и наехал на пешехода видео",
-  "source": "onliner.by",
-  "photoId": "cm:9481084",
-  "publishedAt": "2026-11-04T17:03:29+03:00",
-  "addedAt": "2026-11-04T18:01:57.735720+00:00"
- },
- {
   "normalizedUrl": "https://tech.onliner.by/go/800310",
   "normalizedTitle": "минская школьница поверила неизвестным и осталась с заблокированным айфоном",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:bba6ecc6-13e6-41c6-aae0-810264e2e9d6",
   "publishedAt": "2026-12-04T19:43:17+03:00",
   "addedAt": "2026-12-04T18:01:48.986218+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/ledyanoy-dozhd-v-minske-328-chelovek-postradali-46-gospitalizirovany",
+  "normalizedTitle": "ледяной дождь в минске 328 человек пострадали 46 госпитализированы",
+  "source": "belnovosti.by",
+  "photoId": "ov:7034409d-dc87-4226-961e-5b24beaf971c",
+  "publishedAt": "2026-12-04T16:57:57+03:00",
+  "addedAt": "2026-12-05T05:01:27.639578+00:00"
  }
 ]
