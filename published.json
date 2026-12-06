@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273498",
-  "normalizedTitle": "видео на мкад столкнулись три автомобиля в больницу попали два человека видео",
-  "source": "onliner.by",
-  "photoId": "cm:194531705",
-  "publishedAt": "2026-11-05T14:36:55+03:00",
-  "addedAt": "2026-11-05T18:01:55.742398+00:00"
- },
- {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/na-pozhare-v-stolice-pogibla-58-letnyaya-minchanka-osnovnaya-versiya-sledovateley",
-  "normalizedTitle": "на пожаре в столице погибла 58 летняя минчанка основная версия следователей",
-  "source": "belnovosti.by",
-  "photoId": "cm:140209483",
-  "publishedAt": "2026-11-05T12:23:00+03:00",
-  "addedAt": "2026-11-06T05:01:21.337675+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/ne-ubedilas-v-bezopasnosti-manevra-v-minske-voditel-ford-stolknulas-s-avtobusom",
   "normalizedTitle": "не убедилась в безопасности маневра в минске водитель ford столкнулась с автобусом",
   "source": "belnovosti.by",
@@ -694,5 +678,13 @@
   "photoId": "cm:143198012",
   "publishedAt": "2026-12-05T15:30:00+03:00",
   "addedAt": "2026-12-05T18:01:35.851099+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/vpervye-v-belarusi-v-minske-startoval-chempionat-mira-po-shou-standart",
+  "normalizedTitle": "впервые в беларуси в минске стартовал чемпионат мира по шоу стандарт",
+  "source": "belnovosti.by",
+  "photoId": "cm:115642052",
+  "publishedAt": "2026-12-05T22:00:00+03:00",
+  "addedAt": "2026-12-06T05:01:32.903261+00:00"
  }
 ]
