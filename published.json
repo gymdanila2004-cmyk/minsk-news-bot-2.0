@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/izmenitsya-rabota-transporta-v-minske-na-ul-ya-luchiny-9-10-noyabrya-2026-goda-budet",
-  "normalizedTitle": "изменится работа транспорта в минске на ул я лучины 9 10 ноября 2026 года будет ограничено движение",
-  "source": "belnovosti.by",
-  "photoId": "ov:2aa62d66-1758-4fd5-a6da-e251fce4c54c",
-  "publishedAt": "2026-11-07T18:40:00+03:00",
-  "addedAt": "2026-11-07T18:01:53.141687+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/kladut-bez-roditeley-kak-v-minske-gospitaliziruyut-detey-i-pochemu-vopros-vzbudorazhil",
   "normalizedTitle": "кладут без родителей как в минске госпитализируют детей и почему вопрос взбудоражил соцсети",
   "source": "belnovosti.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:153868621",
   "publishedAt": "2026-12-07T11:30:49+03:00",
   "addedAt": "2026-12-07T13:03:42.760710+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1278365",
+  "normalizedTitle": "север минска активно застраивают какие дороги там появились в 2026 году",
+  "source": "onliner.by",
+  "photoId": "cm:87569213",
+  "publishedAt": "2026-12-07T16:58:18+03:00",
+  "addedAt": "2026-12-07T18:02:33.108637+00:00"
  }
 ]
