@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273807",
-  "normalizedTitle": "на проспекте дзержинского byd сбил 66 летнюю женщину видео",
-  "source": "onliner.by",
-  "photoId": "ov:a0f4e550-97ce-4d60-b49e-600ae01e1fc1",
-  "publishedAt": "2026-11-06T20:59:31+03:00",
-  "addedAt": "2026-11-06T18:01:56.825864+00:00"
- },
- {
   "normalizedUrl": "https://realt.onliner.by/go/1140892",
   "normalizedTitle": "панорамы улиц минска обновились смотрите как изменился город за три года",
   "source": "onliner.by",
@@ -694,5 +686,13 @@
   "photoId": "cm:30854948",
   "publishedAt": "2026-12-06T19:30:00+03:00",
   "addedAt": "2026-12-06T18:01:28.211480+00:00"
+ },
+ {
+  "normalizedUrl": "https://sport.onliner.by/go/53260",
+  "normalizedTitle": "известный белорусский футболист завершил карьеру",
+  "source": "onliner.by",
+  "photoId": "cm:4998021",
+  "publishedAt": "2026-12-06T19:14:45+03:00",
+  "addedAt": "2026-12-07T05:01:29.823526+00:00"
  }
 ]
