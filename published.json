@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://realt.onliner.by/go/1140892",
-  "normalizedTitle": "панорамы улиц минска обновились смотрите как изменился город за три года",
-  "source": "onliner.by",
-  "photoId": "ov:a4b3008f-7286-44ec-89fe-966c0bf2201a",
-  "publishedAt": "2026-11-07T08:00:00+03:00",
-  "addedAt": "2026-11-07T05:02:09.775539+00:00"
- },
- {
-  "normalizedUrl": "https://auto.onliner.by/go/1273818",
-  "normalizedTitle": "минсктранс не согласовал новые рейсы в польшу и литву вмешался март",
-  "source": "onliner.by",
-  "photoId": "cm:80393771",
-  "publishedAt": "2026-11-07T11:29:52+03:00",
-  "addedAt": "2026-11-07T13:01:27.029571+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/izmenitsya-rabota-transporta-v-minske-na-ul-ya-luchiny-9-10-noyabrya-2026-goda-budet",
   "normalizedTitle": "изменится работа транспорта в минске на ул я лучины 9 10 ноября 2026 года будет ограничено движение",
   "source": "belnovosti.by",
@@ -694,5 +678,13 @@
   "photoId": "cm:4998021",
   "publishedAt": "2026-12-06T19:14:45+03:00",
   "addedAt": "2026-12-07T05:01:29.823526+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-kletke-gromko-krichit-miliciya-minska-proveryaet-soobshchenie-o-zhestokom-obrashchenii-s",
+  "normalizedTitle": "в клетке громко кричит милиция минска проверяет сообщение о жестоком обращении с животным",
+  "source": "belnovosti.by",
+  "photoId": "cm:153868621",
+  "publishedAt": "2026-12-07T11:30:49+03:00",
+  "addedAt": "2026-12-07T13:03:42.760710+00:00"
  }
 ]
