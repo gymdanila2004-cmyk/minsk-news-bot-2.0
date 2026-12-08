@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/kladut-bez-roditeley-kak-v-minske-gospitaliziruyut-detey-i-pochemu-vopros-vzbudorazhil",
-  "normalizedTitle": "кладут без родителей как в минске госпитализируют детей и почему вопрос взбудоражил соцсети",
-  "source": "belnovosti.by",
-  "photoId": "cm:166958167",
-  "publishedAt": "2026-11-08T02:30:00+03:00",
-  "addedAt": "2026-11-08T05:01:35.967215+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1273850",
   "normalizedTitle": "в минске водитель hongqi выехал на красный и попал в дтп видео",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:87569213",
   "publishedAt": "2026-12-07T16:58:18+03:00",
   "addedAt": "2026-12-07T18:02:33.108637+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/bolee-100-meropriyatiy-kak-v-minske-budut-prazdnovat-novyy-god-i-rozhdestvo",
+  "normalizedTitle": "более 100 мероприятий как в минске будут праздновать новый год и рождество",
+  "source": "belnovosti.by",
+  "photoId": "ov:a4b3008f-7286-44ec-89fe-966c0bf2201a",
+  "publishedAt": "2026-12-08T04:30:00+03:00",
+  "addedAt": "2026-12-08T05:01:52.824289+00:00"
  }
 ]
