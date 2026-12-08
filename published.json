@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://realt.onliner.by/go/1141769",
-  "normalizedTitle": "а где будете мыться в минске нашли необычную квартиру в аренду за 450 рублей",
-  "source": "onliner.by",
-  "photoId": "cm:114060605",
-  "publishedAt": "2026-11-08T12:43:28+03:00",
-  "addedAt": "2026-11-08T18:01:27.892492+00:00"
- },
- {
   "normalizedUrl": "https://tech.onliner.by/go/800627",
   "normalizedTitle": "стоит ли сегодня покупать бэушную видеокарту ремонтник рассказал про опасности и дал советы",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:9481084",
   "publishedAt": "2026-12-08T10:13:52+03:00",
   "addedAt": "2026-12-08T13:01:56.572883+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1278556",
+  "normalizedTitle": "дтп на перекрестке в минске volkswagen отбросило на светофор видео",
+  "source": "onliner.by",
+  "photoId": "cm:100908603",
+  "publishedAt": "2026-12-08T16:06:40+03:00",
+  "addedAt": "2026-12-08T18:01:51.188447+00:00"
  }
 ]
