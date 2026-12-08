@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273850",
-  "normalizedTitle": "в минске водитель hongqi выехал на красный и попал в дтп видео",
-  "source": "onliner.by",
-  "photoId": "ov:760e75a3-85a3-42a0-99a0-92f43cc0f73a",
-  "publishedAt": "2026-11-08T12:08:39+03:00",
-  "addedAt": "2026-11-08T13:01:50.090048+00:00"
- },
- {
   "normalizedUrl": "https://realt.onliner.by/go/1141769",
   "normalizedTitle": "а где будете мыться в минске нашли необычную квартиру в аренду за 450 рублей",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:a4b3008f-7286-44ec-89fe-966c0bf2201a",
   "publishedAt": "2026-12-08T04:30:00+03:00",
   "addedAt": "2026-12-08T05:01:52.824289+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-na-18-m-etazhe-zhilogo-doma-sluchilsya-pozhar-chto-izvestno-k-etomu-momentu",
+  "normalizedTitle": "в минске на 18 м этаже жилого дома случился пожар что известно к этому моменту",
+  "source": "belnovosti.by",
+  "photoId": "cm:9481084",
+  "publishedAt": "2026-12-08T10:13:52+03:00",
+  "addedAt": "2026-12-08T13:01:56.572883+00:00"
  }
 ]
