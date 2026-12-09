@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://tech.onliner.by/go/800627",
-  "normalizedTitle": "стоит ли сегодня покупать бэушную видеокарту ремонтник рассказал про опасности и дал советы",
-  "source": "onliner.by",
-  "photoId": "cm:155176555",
-  "publishedAt": "2026-11-09T08:00:10+03:00",
-  "addedAt": "2026-11-09T05:01:28.674102+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1273986",
   "normalizedTitle": "в минске водителю volkswagen стало плохо за рулем он вылетел с дороги и сбил пешехода",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:100908603",
   "publishedAt": "2026-12-08T16:06:40+03:00",
   "addedAt": "2026-12-08T18:01:51.188447+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/kak-v-minske-poluchit-arendnoe-zhile-chto-govoryat-v-merii",
+  "normalizedTitle": "как в минске получить арендное жилье что говорят в мэрии",
+  "source": "belnovosti.by",
+  "photoId": "cm:141388209",
+  "publishedAt": "2026-12-08T08:17:16+03:00",
+  "addedAt": "2026-12-09T05:01:34.208464+00:00"
  }
 ]
