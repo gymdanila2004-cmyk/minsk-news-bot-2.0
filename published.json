@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-gai-raskryli-podrobnosti-avarii-s-chetyrmya-mashinami-na-mkad",
-  "normalizedTitle": "в гаи раскрыли подробности аварии с четырьмя машинами на мкад",
-  "source": "belnovosti.by",
-  "photoId": "ov:5a9825a9-e3d4-4d60-9c78-f5f0339f7fe9",
-  "publishedAt": "2026-11-09T22:40:00+03:00",
-  "addedAt": "2026-11-10T05:01:53.438827+00:00"
- },
- {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/na-mkad-stolknulis-geely-belgee-i-bmw",
-  "normalizedTitle": "на мкад столкнулись geely belgee и bmw",
-  "source": "belnovosti.by",
-  "photoId": "ov:61f24399-aec0-44b1-af76-afefe9828410",
-  "publishedAt": "2026-11-09T21:40:00+03:00",
-  "addedAt": "2026-11-10T13:01:37.057117+00:00"
- },
- {
   "normalizedUrl": "https://people.onliner.by/go/1344390",
   "normalizedTitle": "минчанки пожаловались на тараканов кафе и столовая в гуме временно не работают",
   "source": "onliner.by",
@@ -702,5 +686,13 @@
   "photoId": "cm:140789553",
   "publishedAt": "2026-12-09T15:32:08+03:00",
   "addedAt": "2026-12-10T05:01:38.408329+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1278857",
+  "normalizedTitle": "в беларуси стартовали продажи российских changan у нас они сильно дешевле чем в россии",
+  "source": "onliner.by",
+  "photoId": "cm:151644989",
+  "publishedAt": "2026-12-10T14:28:07+03:00",
+  "addedAt": "2026-12-10T13:01:43.403380+00:00"
  }
 ]
