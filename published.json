@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1273986",
-  "normalizedTitle": "в минске водителю volkswagen стало плохо за рулем он вылетел с дороги и сбил пешехода",
-  "source": "onliner.by",
-  "photoId": "ov:3b38e36f-2d61-48a5-8cc0-0cfc707d7937",
-  "publishedAt": "2026-11-09T14:21:48+03:00",
-  "addedAt": "2026-11-09T18:02:09.184874+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/v-gai-raskryli-podrobnosti-avarii-s-chetyrmya-mashinami-na-mkad",
   "normalizedTitle": "в гаи раскрыли подробности аварии с четырьмя машинами на мкад",
   "source": "belnovosti.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:128639416",
   "publishedAt": "2026-12-09T18:40:00+03:00",
   "addedAt": "2026-12-09T18:01:38.200005+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-63-letniy-voditel-changan-sprovociroval-dtp-s-uchastiem-3-avtomobiley",
+  "normalizedTitle": "в минске 63 летний водитель changan спровоцировал дтп с участием 3 автомобилей",
+  "source": "belnovosti.by",
+  "photoId": "cm:140789553",
+  "publishedAt": "2026-12-09T15:32:08+03:00",
+  "addedAt": "2026-12-10T05:01:38.408329+00:00"
  }
 ]
