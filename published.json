@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1274307",
-  "normalizedTitle": "не работал светофор в минске водитель audi сбила пешехода момент дтп попал на видео",
-  "source": "onliner.by",
-  "photoId": "cm:24958921",
-  "publishedAt": "2026-11-11T14:49:20+03:00",
-  "addedAt": "2026-11-11T13:01:44.988364+00:00"
- },
- {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/kto-vinovat-poyavilis-podrobnosti-dtp-s-marshrutkoy-v-minske",
-  "normalizedTitle": "кто виноват появились подробности дтп с маршруткой в минске",
-  "source": "belnovosti.by",
-  "photoId": "cm:57938407",
-  "publishedAt": "2026-11-11T11:24:49+03:00",
-  "addedAt": "2026-11-11T18:01:39.208295+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-u-st-m-akademiya-nauk-marshrutka-vrezalas-v-stolb-est-postradavshie",
   "normalizedTitle": "в минске у ст м академия наук маршрутка врезалась в столб есть пострадавшие",
   "source": "belnovosti.by",
@@ -702,5 +686,13 @@
   "photoId": "cm:56681996",
   "publishedAt": "2026-12-11T15:38:46+03:00",
   "addedAt": "2026-12-11T13:01:29.539889+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1147689",
+  "normalizedTitle": "в минске появится еще один крупный жк рядом с метро где для него нашли место",
+  "source": "onliner.by",
+  "photoId": "cm:140605629",
+  "publishedAt": "2026-12-11T18:16:31+03:00",
+  "addedAt": "2026-12-11T18:01:43.535247+00:00"
  }
 ]
