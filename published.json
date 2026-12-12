@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-u-st-m-akademiya-nauk-marshrutka-vrezalas-v-stolb-est-postradavshie",
-  "normalizedTitle": "в минске у ст м академия наук маршрутка врезалась в столб есть пострадавшие",
-  "source": "belnovosti.by",
-  "photoId": "ov:591ea59c-d7bb-4583-b275-60338ceeb376",
-  "publishedAt": "2026-11-11T10:58:41+03:00",
-  "addedAt": "2026-11-12T05:01:40.371009+00:00"
- },
- {
   "normalizedUrl": "https://money.onliner.by/go/354889",
   "normalizedTitle": "минчанин приехал на встречу со знакомым и лишился 2000 тот угрожал ему пистолетом видео",
   "source": "onliner.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:134682226",
   "publishedAt": "2026-12-11T17:20:42+03:00",
   "addedAt": "2026-12-12T05:01:29.725615+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1279317",
+  "normalizedTitle": "снегопад в минске глазами фотографа onlíner",
+  "source": "onliner.by",
+  "photoId": "cm:11767756",
+  "publishedAt": "2026-12-11T22:21:45+03:00",
+  "addedAt": "2026-12-12T13:01:34.094698+00:00"
  }
 ]
