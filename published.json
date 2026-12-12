@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://money.onliner.by/go/354889",
-  "normalizedTitle": "минчанин приехал на встречу со знакомым и лишился 2000 тот угрожал ему пистолетом видео",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-11-12T14:51:02+03:00",
-  "addedAt": "2026-11-12T13:02:47.481798+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/v-investprogrammu-minska-vnesli-izmeneniya-kakie-obekty-poluchat-dopfinansirovanie",
   "normalizedTitle": "в инвестпрограмму минска внесли изменения какие объекты получат допфинансирование",
   "source": "belnovosti.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:11767756",
   "publishedAt": "2026-12-11T22:21:45+03:00",
   "addedAt": "2026-12-12T13:01:34.094698+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/shema-proezda-i-rabota-obshchestvennogo-transporta-izmenilis-v-svyazi-s-otkrytiem-novogo",
+  "normalizedTitle": "схема проезда и работа общественного транспорта изменились в связи с открытием нового путепровода в минске",
+  "source": "belnovosti.by",
+  "photoId": "cm:57938407",
+  "publishedAt": "2026-12-12T19:38:00+03:00",
+  "addedAt": "2026-12-12T18:01:24.034875+00:00"
  }
 ]
