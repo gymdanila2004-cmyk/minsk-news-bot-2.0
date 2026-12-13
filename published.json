@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1274573",
-  "normalizedTitle": "видео водитель faw поворачивал налево и сбил женщину пешеход в больнице видео",
-  "source": "onliner.by",
-  "photoId": "cm:110993142",
-  "publishedAt": "2026-11-12T17:00:30+03:00",
-  "addedAt": "2026-11-13T05:01:43.208260+00:00"
- },
- {
   "normalizedUrl": "https://sport.onliner.by/go/48892",
   "normalizedTitle": "беларусь сыграет в лиге наций уефа соболенко на итоговом турнире wta анонс выходных",
   "source": "onliner.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:25274557",
   "publishedAt": "2026-12-12T19:37:06+03:00",
   "addedAt": "2026-12-13T05:01:19.161029+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/dve-minchanki-ustroili-fotosessiyu-v-perehode-i-ostalis-bez-shtanov",
+  "normalizedTitle": "две минчанки устроили фотосессию в переходе и остались без штанов",
+  "source": "belnovosti.by",
+  "photoId": "cm:4865538",
+  "publishedAt": "2026-12-13T15:43:00+03:00",
+  "addedAt": "2026-12-13T13:01:34.997116+00:00"
  }
 ]
