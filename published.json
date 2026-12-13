@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://sport.onliner.by/go/48892",
-  "normalizedTitle": "беларусь сыграет в лиге наций уефа соболенко на итоговом турнире wta анонс выходных",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-11-13T10:40:54+03:00",
-  "addedAt": "2026-11-13T13:02:36.947655+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1274754",
   "normalizedTitle": "из за аварии на рокоссовского остановились троллейбусы видео видео",
   "source": "onliner.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:4865538",
   "publishedAt": "2026-12-13T15:43:00+03:00",
   "addedAt": "2026-12-13T13:01:34.997116+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/138-mashin-i-pochti-13-tys-rabochih-chistyat-minskie-dvory-ot-snega-i-gololeda-13-dekabrya",
+  "normalizedTitle": "138 машин и почти 1 3 тыс рабочих чистят минские дворы от снега и гололеда 13 декабря 2026 года",
+  "source": "belnovosti.by",
+  "photoId": "cm:70385335",
+  "publishedAt": "2026-12-13T16:50:00+03:00",
+  "addedAt": "2026-12-13T18:01:29.076303+00:00"
  }
 ]
