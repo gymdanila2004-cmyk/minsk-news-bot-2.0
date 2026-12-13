@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-investprogrammu-minska-vnesli-izmeneniya-kakie-obekty-poluchat-dopfinansirovanie",
-  "normalizedTitle": "в инвестпрограмму минска внесли изменения какие объекты получат допфинансирование",
-  "source": "belnovosti.by",
-  "photoId": "cm:153605446",
-  "publishedAt": "2026-11-12T19:50:55+03:00",
-  "addedAt": "2026-11-12T18:02:06.437678+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1274573",
   "normalizedTitle": "видео водитель faw поворачивал налево и сбил женщину пешеход в больнице видео",
   "source": "onliner.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:57938407",
   "publishedAt": "2026-12-12T19:38:00+03:00",
   "addedAt": "2026-12-12T18:01:24.034875+00:00"
+ },
+ {
+  "normalizedUrl": "https://people.onliner.by/go/1351221",
+  "normalizedTitle": "под минском устроили зимние гулянья показываем как это выглядит",
+  "source": "onliner.by",
+  "photoId": "cm:25274557",
+  "publishedAt": "2026-12-12T19:37:06+03:00",
+  "addedAt": "2026-12-13T05:01:19.161029+00:00"
  }
 ]
