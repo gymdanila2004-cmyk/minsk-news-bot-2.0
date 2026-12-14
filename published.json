@@ -1,29 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/taksist-na-nemige-vyehal-na-krasnyy-stolknulsya-s-drugim-taksi-i-vrezalsya-v-stolb",
-  "normalizedTitle": "таксист на немиге выехал на красный столкнулся с другим такси и врезался в столб",
-  "source": "belnovosti.by",
-  "photoId": "cm:9559670",
-  "publishedAt": "2026-11-13T17:00:00+03:00",
-  "addedAt": "2026-11-14T05:01:32.671355+00:00"
- },
- {
-  "normalizedUrl": "https://auto.onliner.by/go/1274789",
-  "normalizedTitle": "три человека погибли в дтп с микроавтобусом и фурой под минском",
-  "source": "onliner.by",
-  "photoId": "cm:59021070",
-  "publishedAt": "2026-11-14T09:56:33+03:00",
-  "addedAt": "2026-11-14T13:01:19.982041+00:00"
- },
- {
-  "normalizedUrl": "https://sport.onliner.by/go/49094",
-  "normalizedTitle": "женский футбольный клуб минск в восьмой раз стал чемпионом беларуси",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-11-14T20:40:39+03:00",
-  "addedAt": "2026-11-14T18:01:40.987102+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1274812",
   "normalizedTitle": "показали почти готовую дорогу колядичи гатово когда открытие видео",
   "source": "onliner.by",
@@ -702,5 +678,13 @@
   "photoId": "cm:65928547",
   "publishedAt": "2026-12-13T17:24:00+03:00",
   "addedAt": "2026-12-14T05:01:27.603851+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1279590",
+  "normalizedTitle": "водитель каршерингового volkswagen врезался в авто которое отлетело в tesla видео от читателя видео обновлено",
+  "source": "onliner.by",
+  "photoId": "cm:110993142",
+  "publishedAt": "2026-12-14T17:50:24+03:00",
+  "addedAt": "2026-12-14T18:01:51.262786+00:00"
  }
 ]
