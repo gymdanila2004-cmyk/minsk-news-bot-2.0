@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1274754",
-  "normalizedTitle": "из за аварии на рокоссовского остановились троллейбусы видео видео",
-  "source": "onliner.by",
-  "photoId": "cm:3006850",
-  "publishedAt": "2026-11-13T18:53:34+03:00",
-  "addedAt": "2026-11-13T18:01:33.030927+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/taksist-na-nemige-vyehal-na-krasnyy-stolknulsya-s-drugim-taksi-i-vrezalsya-v-stolb",
   "normalizedTitle": "таксист на немиге выехал на красный столкнулся с другим такси и врезался в столб",
   "source": "belnovosti.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:70385335",
   "publishedAt": "2026-12-13T16:50:00+03:00",
   "addedAt": "2026-12-13T18:01:29.076303+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/minchanin-obokral-zabyvchivogo-soseda-po-obshchezhitiyu",
+  "normalizedTitle": "минчанин обокрал забывчивого соседа по общежитию",
+  "source": "belnovosti.by",
+  "photoId": "cm:65928547",
+  "publishedAt": "2026-12-13T17:24:00+03:00",
+  "addedAt": "2026-12-14T05:01:27.603851+00:00"
  }
 ]
