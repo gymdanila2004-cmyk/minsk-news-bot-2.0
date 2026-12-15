@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1274923",
-  "normalizedTitle": "под минском пьяный водитель устроил дтп оказалось с 2 52 промилле он ехал на работу",
-  "source": "onliner.by",
-  "photoId": "cm:180533265",
-  "publishedAt": "2026-11-15T13:59:44+03:00",
-  "addedAt": "2026-11-15T18:01:43.647573+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1274899",
   "normalizedTitle": "в минске столкнулись alfa romeo и belgee четырех человек доставили в больницу",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "cm:128639471",
   "publishedAt": "2026-12-15T15:36:32+03:00",
   "addedAt": "2026-12-15T13:02:05.464449+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1279821",
+  "normalizedTitle": "со мкад хотят убрать большегрузы и тихоходы вот как это будет",
+  "source": "onliner.by",
+  "photoId": "cm:59021074",
+  "publishedAt": "2026-12-15T17:47:09+03:00",
+  "addedAt": "2026-12-15T18:01:48.207373+00:00"
  }
 ]
