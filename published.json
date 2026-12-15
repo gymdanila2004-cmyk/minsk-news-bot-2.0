@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1274812",
-  "normalizedTitle": "показали почти готовую дорогу колядичи гатово когда открытие видео",
-  "source": "onliner.by",
-  "photoId": "cm:59021074",
-  "publishedAt": "2026-11-14T15:10:27+03:00",
-  "addedAt": "2026-11-15T05:03:37.922763+00:00"
- },
- {
-  "normalizedUrl": "https://auto.onliner.by/go/1274960",
-  "normalizedTitle": "на мкад столкнулись самосвал и легковушка",
-  "source": "onliner.by",
-  "photoId": "cm:57938403",
-  "publishedAt": "2026-11-15T15:59:51+03:00",
-  "addedAt": "2026-11-15T13:01:29.265638+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1274923",
   "normalizedTitle": "под минском пьяный водитель устроил дтп оказалось с 2 52 промилле он ехал на работу",
   "source": "onliner.by",
@@ -694,5 +678,13 @@
   "photoId": "cm:59021070",
   "publishedAt": "2026-12-14T15:28:05+03:00",
   "addedAt": "2026-12-15T05:01:44.955627+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/kommunalnye-sluzhby-ochistili-ot-snega-i-naledi-120-krysh-v-stolice",
+  "normalizedTitle": "коммунальные службы очистили от снега и наледи 120 крыш в столице",
+  "source": "belnovosti.by",
+  "photoId": "cm:128639471",
+  "publishedAt": "2026-12-15T15:36:32+03:00",
+  "addedAt": "2026-12-15T13:02:05.464449+00:00"
  }
 ]
