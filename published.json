@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1275082",
-  "normalizedTitle": "как будто автоподстава peugeot на мкад передумал перестраиваться чуть не случилось дтп видео",
-  "source": "onliner.by",
-  "photoId": "cm:133833326",
-  "publishedAt": "2026-11-16T18:21:34+03:00",
-  "addedAt": "2026-11-16T18:01:44.010476+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/passazhiram-minskogo-metro-napomnili-chto-nelzya-delat-s-vyklyuchatelyami-stop",
   "normalizedTitle": "пассажирам минского метро напомнили что нельзя делать с выключателями stop",
   "source": "belnovosti.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:a1b29b22-a03a-4708-8bc0-13bdd549c945",
   "publishedAt": "2026-12-16T12:13:25+03:00",
   "addedAt": "2026-12-16T13:02:02.279538+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/na-peresechenii-lidskoy-i-nyomanskoy-v-minske-iz-pod-zemli-vyrvalsya-fontan-vody",
+  "normalizedTitle": "на пересечении лидской и неманской в минске из под земли вырвался фонтан воды",
+  "source": "belnovosti.by",
+  "photoId": "ov:7ca60641-3642-4278-a840-413075ad8a3c",
+  "publishedAt": "2026-12-16T18:36:37+03:00",
+  "addedAt": "2026-12-16T18:01:56.447708+00:00"
  }
 ]
