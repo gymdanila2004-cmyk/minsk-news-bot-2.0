@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/passazhiram-minskogo-metro-napomnili-chto-nelzya-delat-s-vyklyuchatelyami-stop",
-  "normalizedTitle": "пассажирам минского метро напомнили что нельзя делать с выключателями stop",
-  "source": "belnovosti.by",
-  "photoId": "ov:62a92aaa-b9d5-4280-be46-4acf75c81db0",
-  "publishedAt": "2026-11-17T01:30:00+03:00",
-  "addedAt": "2026-11-17T05:01:35.095391+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1275292",
   "normalizedTitle": "в минске на путепроводе перевернулся автомобиль bmw это попало на видео видео обновлено",
   "source": "onliner.by",
@@ -686,5 +678,13 @@
   "photoId": "ov:7ca60641-3642-4278-a840-413075ad8a3c",
   "publishedAt": "2026-12-16T18:36:37+03:00",
   "addedAt": "2026-12-16T18:01:56.447708+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1279931",
+  "normalizedTitle": "убили водителя и таксиста виновных нашли спустя 30 лет подробности расследования",
+  "source": "onliner.by",
+  "photoId": "cm:133833326",
+  "publishedAt": "2026-12-16T18:32:26+03:00",
+  "addedAt": "2026-12-17T05:01:39.948870+00:00"
  }
 ]
