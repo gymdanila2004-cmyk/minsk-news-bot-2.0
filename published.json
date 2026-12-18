@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://realt.onliner.by/go/1143731",
-  "normalizedTitle": "разбитые окна мусор это про усадьбу в прилуках после того как она стала популярной",
-  "source": "onliner.by",
-  "photoId": null,
-  "publishedAt": "2026-11-18T13:30:32+03:00",
-  "addedAt": "2026-11-18T13:02:52.128287+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/v-metro-minska-hotel-proyti-paren-s-trostyu-so-skrytym-lezviem",
   "normalizedTitle": "в метро минска хотел пройти парень с тростью со скрытым лезвием",
   "source": "belnovosti.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:79604520",
   "publishedAt": "2026-12-18T10:09:51+03:00",
   "addedAt": "2026-12-18T13:01:32.955041+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1280315",
+  "normalizedTitle": "на улице седых в минске столкнулись две машины одна из них вылетела за пределы дороги видео",
+  "source": "onliner.by",
+  "photoId": "cm:158000275",
+  "publishedAt": "2026-12-18T19:12:50+03:00",
+  "addedAt": "2026-12-18T18:01:39.434457+00:00"
  }
 ]
