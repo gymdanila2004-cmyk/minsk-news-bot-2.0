@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1275292",
-  "normalizedTitle": "в минске на путепроводе перевернулся автомобиль bmw это попало на видео видео обновлено",
-  "source": "onliner.by",
-  "photoId": "cm:203378911",
-  "publishedAt": "2026-11-17T18:10:06+03:00",
-  "addedAt": "2026-11-17T18:01:49.497354+00:00"
- },
- {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-s-yanvarya-otremontirovali-1-002-podezda",
-  "normalizedTitle": "в минске с января отремонтировали 1 002 подъезда",
-  "source": "belnovosti.by",
-  "photoId": "cm:90966229",
-  "publishedAt": "2026-11-17T08:15:35+03:00",
-  "addedAt": "2026-11-18T05:01:35.537647+00:00"
- },
- {
   "normalizedUrl": "https://realt.onliner.by/go/1143731",
   "normalizedTitle": "разбитые окна мусор это про усадьбу в прилуках после того как она стала популярной",
   "source": "onliner.by",
@@ -702,5 +686,13 @@
   "photoId": "ov:cdecaa39-ea86-4238-97c1-55898d33fb0f",
   "publishedAt": "2026-12-17T16:07:23+03:00",
   "addedAt": "2026-12-17T18:01:48.037953+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/sk-vozbudil-delo-posle-obrusheniya-zdaniya-na-volodarskogo-v-minske",
+  "normalizedTitle": "ск возбудил дело после обрушения здания на володарского в минске",
+  "source": "belnovosti.by",
+  "photoId": "cm:36413466",
+  "publishedAt": "2026-12-17T10:28:00+03:00",
+  "addedAt": "2026-12-18T05:01:43.343385+00:00"
  }
 ]
