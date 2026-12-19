@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-metro-minska-hotel-proyti-paren-s-trostyu-so-skrytym-lezviem",
-  "normalizedTitle": "в метро минска хотел пройти парень с тростью со скрытым лезвием",
-  "source": "belnovosti.by",
-  "photoId": "cm:79646669",
-  "publishedAt": "2026-11-18T15:26:00+03:00",
-  "addedAt": "2026-11-18T18:03:27.899396+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-gai-provodit-reydy-kogo-proveryayut",
   "normalizedTitle": "в минске гаи проводит рейды кого проверяют",
   "source": "belnovosti.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:158000275",
   "publishedAt": "2026-12-18T19:12:50+03:00",
   "addedAt": "2026-12-18T18:01:39.434457+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1280265",
+  "normalizedTitle": "на мкад пробка в районе карвата фура с легковушкой не поделили полосу",
+  "source": "onliner.by",
+  "photoId": "cm:159876011",
+  "publishedAt": "2026-12-18T16:04:54+03:00",
+  "addedAt": "2026-12-19T05:01:25.143932+00:00"
  }
 ]
