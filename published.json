@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minske-gai-provodit-reydy-kogo-proveryayut",
-  "normalizedTitle": "в минске гаи проводит рейды кого проверяют",
-  "source": "belnovosti.by",
-  "photoId": "cm:43156552",
-  "publishedAt": "2026-11-18T19:27:44+03:00",
-  "addedAt": "2026-11-19T05:01:42.209024+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1245534",
   "normalizedTitle": "серьезная авария с электробусом в минске суд вынес приговор видео обновлено",
   "source": "onliner.by",
@@ -702,5 +694,13 @@
   "photoId": "cm:159876011",
   "publishedAt": "2026-12-18T16:04:54+03:00",
   "addedAt": "2026-12-19T05:01:25.143932+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1280335",
+  "normalizedTitle": "ночью на проспекте независимости столкнулись chevrolet и mercedes видео",
+  "source": "onliner.by",
+  "photoId": "cm:90966229",
+  "publishedAt": "2026-12-19T12:06:15+03:00",
+  "addedAt": "2026-12-19T13:01:35.182090+00:00"
  }
 ]
