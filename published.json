@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1245534",
-  "normalizedTitle": "серьезная авария с электробусом в минске суд вынес приговор видео обновлено",
-  "source": "onliner.by",
-  "photoId": "cm:19324590",
-  "publishedAt": "2026-11-19T16:53:56+03:00",
-  "addedAt": "2026-11-19T18:01:49.960767+00:00"
- },
- {
   "normalizedUrl": "https://money.onliner.by/go/356111",
   "normalizedTitle": "почему надо переплачивать мужчина пожаловался на стоимость билетов на автобус в аэропорт",
   "source": "onliner.by",
@@ -710,5 +702,13 @@
   "photoId": "ov:7d7e2cd8-b240-48a4-9f85-d674d695205b",
   "publishedAt": "2026-12-19T19:05:36+03:00",
   "addedAt": "2026-12-19T18:01:32.086319+00:00"
+ },
+ {
+  "normalizedUrl": "https://sport.onliner.by/go/55598",
+  "normalizedTitle": "третья победа подряд минское динамо одолело московский цска",
+  "source": "onliner.by",
+  "photoId": "cm:43156552",
+  "publishedAt": "2026-12-19T20:40:06+03:00",
+  "addedAt": "2026-12-20T05:01:34.846742+00:00"
  }
 ]
