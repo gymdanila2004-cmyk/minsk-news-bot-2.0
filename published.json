@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1254295",
-  "normalizedTitle": "пока водители на мкад разбирались с дтп в них въехала еще одна машина обновлено",
-  "source": "onliner.by",
-  "photoId": "cm:116606134",
-  "publishedAt": "2026-11-20T16:44:44+03:00",
-  "addedAt": "2026-11-20T18:02:08.533809+00:00"
- },
- {
   "normalizedUrl": "https://sport.onliner.by/go/50198",
   "normalizedTitle": "шарангович против левшунова в нхл развязка в футбольной вышке анонс выходных",
   "source": "onliner.by",
@@ -718,5 +710,13 @@
   "photoId": "ov:6c15d58d-3774-41bd-9a93-0bb60830d788",
   "publishedAt": "2026-12-20T17:26:42+03:00",
   "addedAt": "2026-12-20T18:01:24.232685+00:00"
+ },
+ {
+  "normalizedUrl": "https://realt.onliner.by/go/1149302",
+  "normalizedTitle": "мужчина помог друзьям с ремонтом а потом сломал камеры и заработал уголовное дело",
+  "source": "onliner.by",
+  "photoId": "cm:80399769",
+  "publishedAt": "2026-12-20T16:15:11+03:00",
+  "addedAt": "2026-12-21T05:01:35.133208+00:00"
  }
 ]
