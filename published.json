@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://sport.onliner.by/go/50198",
-  "normalizedTitle": "шарангович против левшунова в нхл развязка в футбольной вышке анонс выходных",
-  "source": "onliner.by",
-  "photoId": "cm:11940260",
-  "publishedAt": "2026-11-20T16:01:12+03:00",
-  "addedAt": "2026-11-21T05:01:36.833307+00:00"
- },
- {
-  "normalizedUrl": "https://realt.onliner.by/go/1144348",
-  "normalizedTitle": "в минске появится новый парк с видом на озеро",
-  "source": "onliner.by",
-  "photoId": "cm:175365",
-  "publishedAt": "2026-11-21T15:59:32+03:00",
-  "addedAt": "2026-11-21T13:01:30.861220+00:00"
- },
- {
   "normalizedUrl": "https://www.belnovosti.by/minsk/gde-v-minske-21-noyabrya-2026-goda-voditeley-vstrechayut-mobilnye-datchiki-skorosti",
   "normalizedTitle": "где в минске 21 ноября 2026 года водителей встречают мобильные датчики скорости",
   "source": "belnovosti.by",
@@ -718,5 +702,13 @@
   "photoId": "cm:80399769",
   "publishedAt": "2026-12-20T16:15:11+03:00",
   "addedAt": "2026-12-21T05:01:35.133208+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-prazdnichnye-dni-obshchestvennyy-transport-minska-pereydet-na-osobyy-grafik",
+  "normalizedTitle": "в праздничные дни общественный транспорт минска перейдет на особый график",
+  "source": "belnovosti.by",
+  "photoId": "cm:42099839",
+  "publishedAt": "2026-12-21T10:32:39+03:00",
+  "addedAt": "2026-12-21T13:01:49.183272+00:00"
  }
 ]
