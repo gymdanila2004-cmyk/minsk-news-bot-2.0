@@ -1,21 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1275929",
-  "normalizedTitle": "в минске у водителя начались судороги за рулем машина врезалась в дерево видео видео",
-  "source": "onliner.by",
-  "photoId": "cm:116606132",
-  "publishedAt": "2026-11-21T09:41:23+03:00",
-  "addedAt": "2026-11-22T05:01:31.335388+00:00"
- },
- {
-  "normalizedUrl": "https://people.onliner.by/go/1346656",
-  "normalizedTitle": "в минске мужчина умер во время приема в частном медцентре",
-  "source": "onliner.by",
-  "photoId": "cm:69792034",
-  "publishedAt": "2026-11-22T15:04:35+03:00",
-  "addedAt": "2026-11-22T13:01:33.529681+00:00"
- },
- {
   "normalizedUrl": "https://money.onliner.by/go/356528",
   "normalizedTitle": "в минске прохожий обокрал женщину корая подарила ему варежки",
   "source": "onliner.by",
@@ -718,5 +702,13 @@
   "photoId": "ov:509f55b0-5d11-442e-84e0-4d989067e8aa",
   "publishedAt": "2026-12-22T04:30:00+03:00",
   "addedAt": "2026-12-22T05:01:29.767046+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-centre-minska-toyota-vrezalas-v-avtobus",
+  "normalizedTitle": "в центре минска toyota врезалась в автобус",
+  "source": "belnovosti.by",
+  "photoId": "ov:3c086bc1-376d-4d13-8439-dad942fbd9b0",
+  "publishedAt": "2026-12-21T21:20:00+03:00",
+  "addedAt": "2026-12-22T13:02:26.993123+00:00"
  }
 ]
