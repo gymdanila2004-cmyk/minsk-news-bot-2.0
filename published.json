@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://www.belnovosti.by/minsk/gde-v-minske-21-noyabrya-2026-goda-voditeley-vstrechayut-mobilnye-datchiki-skorosti",
-  "normalizedTitle": "где в минске 21 ноября 2026 года водителей встречают мобильные датчики скорости",
-  "source": "belnovosti.by",
-  "photoId": "cm:2098328",
-  "publishedAt": "2026-11-21T09:40:00+03:00",
-  "addedAt": "2026-11-21T18:01:42.523701+00:00"
- },
- {
   "normalizedUrl": "https://auto.onliner.by/go/1275929",
   "normalizedTitle": "в минске у водителя начались судороги за рулем машина врезалась в дерево видео видео",
   "source": "onliner.by",
@@ -718,5 +710,13 @@
   "photoId": "cm:109749474",
   "publishedAt": "2026-12-21T18:22:17+03:00",
   "addedAt": "2026-12-21T18:01:37.388828+00:00"
+ },
+ {
+  "normalizedUrl": "https://www.belnovosti.by/minsk/v-minskom-metro-obyasnili-pochemu-ne-vse-poezda-edut-do-konechnoy",
+  "normalizedTitle": "в минском метро объяснили почему не все поезда едут до конечной",
+  "source": "belnovosti.by",
+  "photoId": "ov:509f55b0-5d11-442e-84e0-4d989067e8aa",
+  "publishedAt": "2026-12-22T04:30:00+03:00",
+  "addedAt": "2026-12-22T05:01:29.767046+00:00"
  }
 ]
