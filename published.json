@@ -1,13 +1,5 @@
 [
  {
-  "normalizedUrl": "https://auto.onliner.by/go/1276161",
-  "normalizedTitle": "в минске скорая столкнулась с каршеринговым авто двое пострадавших видео",
-  "source": "onliner.by",
-  "photoId": "cm:30169365",
-  "publishedAt": "2026-11-23T17:05:53+03:00",
-  "addedAt": "2026-11-23T18:01:32.718979+00:00"
- },
- {
   "normalizedUrl": "https://realt.onliner.by/go/1144552",
   "normalizedTitle": "оступился и сорвался вниз с высоты чп на одной из строек минска",
   "source": "onliner.by",
@@ -710,5 +702,13 @@
   "photoId": "cm:158000273",
   "publishedAt": "2026-12-23T15:29:04+03:00",
   "addedAt": "2026-12-23T13:01:35.408676+00:00"
+ },
+ {
+  "normalizedUrl": "https://auto.onliner.by/go/1280881",
+  "normalizedTitle": "после столкновения belgee и changan выехали за пределы проезжей части видео",
+  "source": "onliner.by",
+  "photoId": "cm:203378911",
+  "publishedAt": "2026-12-23T15:08:27+03:00",
+  "addedAt": "2026-12-23T18:01:35.605918+00:00"
  }
 ]
